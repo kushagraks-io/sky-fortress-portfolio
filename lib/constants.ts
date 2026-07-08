@@ -14,7 +14,7 @@ export const PERSONAL = {
   mission: 'To craft intelligent, human-centered technology that bridges the gap between complex systems and beautiful user experiences.',
   email: 'kushrshukla@gmail.com',
   phone: '',
-  github: 'kushagra-10',
+  github: 'kushagraks-io',
   linkedin: 'https://www.linkedin.com/in/kushagrashukla10/',
   portfolio: 'https://kushagrashukla.dev', // Future-proof domain placeholder
   resume: '#contact', // Directs to contact section or can be replaced with '/resume.pdf'
